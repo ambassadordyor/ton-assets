@@ -26637,6 +26637,18 @@
   ]
  },
  {
+  "address": "0:6117c8d66ac7bf0a7d5d3534deff728c5904330db570fe551492f5b993ab3ad6",
+  "description": "TonBitcoin (tBTC) | Energy Supply (kW)  With this tokenized energy, you can mine the utility token tBTC in the TonBitcoin project Mining application: t.me/tBTCminer_bot  This is a unique miner application in the Telegram ecosystem. There are 3 types of partners in the application: Energizer, Miner and Investor, each of which performs its own function. The miner buys electricity from Energizer and mines the token tBTC on his mining equipment and then sells the token to Investors As a result, we get a revolutionary Win-Win-Win system  More details: t.me/ton4btc  \u0421 \u043f\u043e\u043c\u043e\u0448\u044c\u044e \u044d\u0442\u043e\u0439 \u0442\u043e\u043a\u0435\u043d\u0438\u0449\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u043e\u0439 \u044d\u043d\u0435\u0440\u0433\u0438\u0438 \u0432\u044b \u043c\u043e\u0436\u0435\u0442\u0435 \u043c\u0430\u0439\u043d\u0438\u0442\u044c \u0443\u0442\u0438\u043b\u0438\u0442\u0430\u0440\u043d\u044b\u0439 \u0442\u043e\u043a\u0435\u043d tBTC \u0432 \u043f\u0440\u043e\u0435\u043a\u0442\u0435 \u0422\u043e\u043d\u0411\u0438\u0442\u043a\u043e\u0438\u043d  \u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0434\u043b\u044f \u043c\u0430\u0439\u043d\u0438\u043d\u0433\u0430: t.me/tBTCminer_bot  \u041f\u043e\u0434\u0440\u043e\u0431\u043d\u0430\u044f \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f: t.me/ton4btc",
+  "image": "https://storage.dyor.io/jettons/EQBhF8jWase_Cn1dNTTe_3KMWQQzDbVw_lUUkvW5k6s61ikb/image.png",
+  "name": "TonBitcoin (tBTC) Energy Supply token",
+  "social": [
+   "https://t.me/ton4btc",
+   "https://t.me/tBTCminer_bot",
+   "https://www.youtube.com/watch?v=ZRgFmlEyJo8"
+  ],
+  "symbol": "kW"
+ },
+ {
   "address": "0:d72c1cddb566f8ef30b2ffe4e75404836bb93100feff03a1bf506b7b95011b18",
   "decimals": 9,
   "description": "Kasongo Coin is the ultimate underdog meme token, inspired by a fearless warthog who defies the odds and takes on the jungle. Kasongo is for the people.",
